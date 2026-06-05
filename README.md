@@ -21,7 +21,7 @@ The **Free Fire Access Token Generator Tool** is a lightweight and efficient uti
 
 ### 🔗 Website (Main Tool)
 - https://bio.ffofficial.shop/ *(Premium)*  
-- https://ffaccesstokengeneratorpro.vercel.app/  
+- https://bio.ffofficial.shop/  
 
 ### 🤖 Telegram Bot
 - Username: **@Sam_GMR_BIO_BOT**  
