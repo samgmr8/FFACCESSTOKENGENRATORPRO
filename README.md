@@ -20,7 +20,7 @@ The **Free Fire Access Token Generator Tool** is a lightweight and efficient uti
 ## 🌐 Live Access
 
 ### 🔗 Website (Main Tool)
-- https://token.freefireofficial.store/ *(Premium)*  
+- https://bio.ffofficial.shop/ *(Premium)*  
 - https://ffaccesstokengeneratorpro.vercel.app/  
 
 ### 🤖 Telegram Bot
